@@ -1,11 +1,26 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/hero.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/hero.svg" alt="Pranav Thukral: Computer Science &amp; BBA Double Degree · University of Waterloo × Wilfrid Laurier. Discovering how technology and business come together. Always looking for new opportunities at early-stage, Fintech, and AI-focused companies. Feel free to reach out!" width="100%"></picture>
+<a href="https://www.pranavthukral.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/hero.svg?v=bcf6f1c">
+    <img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/hero.svg?v=f3545c2" width="100%" alt="Pranav Thukral · Toronto and Waterloo. A vinyl record slides out of a sleeve featuring a goose relaxing with a guitar. Visit my portfolio.">
+  </picture>
+</a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/section-work.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/section-work.svg" alt="Selected work" width="100%"></picture>
-<a href="https://github.com/PranavThukral/bankingbench"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/work-bankingbench.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/work-bankingbench.svg" alt="BankingBench: Banking coding benchmark whose hardened graders reject 30 of 30 plausible wrong solutions." width="100%"></picture></a>
-<a href="https://github.com/PranavThukral/execution-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/work-execution-lab.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/work-execution-lab.svg" alt="Execution Lab: Stock order simulator comparing immediate, TWAP and VWAP execution." width="100%"></picture></a>
-<a href="https://github.com/PranavThukral/wato_asd_training"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/work-watonomous.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/work-watonomous.svg" alt="WATonomous Navigation: ROS 2 robot navigation: mapping, A* path planning and Pure Pursuit control." width="100%"></picture></a>
-<a href="https://vital-signs-eight.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/work-vital-signs.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/work-vital-signs.svg" alt="Vital Signs: Pixel-art simulation that makes clinical decision-making approachable." width="100%"></picture></a>
+I study **computer science at Waterloo** and **business at Laurier**. At [RBC](https://www.pranavthukral.com/work/rbc), I cut incident lookup time by 68%. At [FOES](https://www.pranavthukral.com/work/foes), I researched 75 private equity firms and automated outreach.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/section-contact.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/section-contact.svg" alt="Contact" width="100%"></picture>
-<a href="https://linkedin.com/in/pranavthukral"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/contact-linkedin.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/contact-linkedin.svg" alt="LinkedIn: linkedin.com/in/pranavthukral" width="100%"></picture></a>
-<a href="mailto:pranavthukral.pt@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/dark/contact-email.svg"><img src="https://raw.githubusercontent.com/PranavThukral/PranavThukral/main/assets/light/contact-email.svg" alt="Email: pranavthukral.pt@gmail.com" width="100%"></picture></a>
+I’m looking for software engineering and product roles, especially on small teams working in fintech or AI.
+
+### Projects on rotation
+
+`A1` **[BankingBench](https://github.com/PranavThukral/bankingbench)** · I wrote 30 buggy solutions to banking problems. My original Python tests missed 20. The revised tests caught all 30.
+
+`A2` **[Execution Lab](https://github.com/PranavThukral/execution-lab)** · One stock order, three ways to fill it. A TypeScript and Python simulator that shows how timing changes the cost.
+
+`B1` **[WATonomous Navigation](https://github.com/PranavThukral/wato_asd_training)** · A simulated robot that maps its surroundings and follows a route using C++, ROS 2, A* and Pure Pursuit.
+
+`B2` **[Vital Signs](https://vital-signs-eight.vercel.app/)** · A pixel-art game where you decide what to do next in a medical emergency.
+
+---
+
+I play badminton and guitar. The goose is on a break. [Send me a song to learn](mailto:pranavthukral.pt@gmail.com?subject=Song%20suggestion).
+
+[Website](https://www.pranavthukral.com/)  ·  [LinkedIn](https://www.linkedin.com/in/pranavthukral)  ·  [Email](mailto:pranavthukral.pt@gmail.com)
